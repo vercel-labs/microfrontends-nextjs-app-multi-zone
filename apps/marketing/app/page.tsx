@@ -16,7 +16,7 @@ export default function Home() {
               src={mfeIcon}
               width={32}
             />
-            Vercel Microfrontends
+            Vercel Microfrontends - BOOM BABY!
           </h1>
           <nav>
             <ul className="flex space-x-4">
